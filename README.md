@@ -16,7 +16,6 @@ Keep winter trips, Secret Santa exchanges, and festive get-togethers fair and st
 
 - **Frontend:** TypeScript, HTML, CSS, Vite
 - **Deployment:** AWS Amplify Hosting
-- **UI & Rapid Prototyping:** Google Stitch & Google AI Studio (Gemini 4 Hydrogen)
 
 ## 🚀 Live Demo
 
