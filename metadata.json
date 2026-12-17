@@ -1,0 +1,6 @@
+{
+  "name": "Winter Split Guard",
+  "description": "Trip & Secret Santa expense splitter with Grinch Mode splurge guard and instant minimum-transfer settlement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
