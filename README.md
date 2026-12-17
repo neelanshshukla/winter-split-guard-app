@@ -1,3 +1,6 @@
+## AWS Integration (PartyRock Companion)
+* **Winter Split Guard — Festive Budget Advisor (Live on AWS PartyRock):** [Try it here](https://partyrock.aws/u/neelanshshukla/Xiizpskln7V_/Winter-Split-Guard-Festive-Budget-Advisor)
+  
 # ❄️ Winter Split Guard
 
 A winter-themed group expense splitter and budget guardrail built for **WeMakeDevs × AWS Winter Hacks** (December 17–20, 2026).
@@ -15,17 +18,16 @@ Keep winter trips, Secret Santa exchanges, and festive get-togethers fair and st
 ## 🛠️ Tech Stack & Build Tools
 
 - **Frontend:** TypeScript, HTML, CSS, Vite
-- **Deployment:** AWS Amplify Hosting
+- **Deployment:** AWS PartyRock (Companion Flow) + Local Vite/TypeScript Build
 
 ## 🚀 Live Demo
 
-- **App (AWS Amplify):** *Add your `*.amplifyapp.app` URL after deploying*
-- **Demo Video (< 3 min):** *Add your public/unlisted video link here*
+- **coming soon**
 
 ## 💻 Run Locally
 
 ```bash
-git clone [https://github.com/neelanshshukla/winter-split-guard-app.git](https://github.com/neelanshshukla/winter-split-guard-app.git)
+git clone https://github.com/neelanshshukla/winter-split-guard-app.git
 cd winter-split-guard-app
 npm install
 npm run dev
